@@ -1,0 +1,44 @@
+### GET request to example server
+GET http://localhost:8080
+
+###
+GET http://localhost:8080/api/v1/responsable_formations
+
+###
+POST http://localhost:8080/api/v1/responsable_formations
+Content-Type: application/json
+
+[
+    {
+    "email": "mbaïbarem@gmail.com",
+    "fonction": "Chef de service d'appûi et conseil",
+    "nom": "Jean",
+    "prenom": "Mbaïbarem"
+    },
+    {
+    "nom":"Matthieu",
+    "prenom": "Ngolo",
+    "fonction": "Chef d'antenne de Bongor",
+    "email": "mattieungolo@gmail.com"
+    },
+    {
+    "nom":  "Paul",
+    "prenom":   "Djepatayom",
+    "fonction": "Agent de terrain",
+    "email":  "mattieungolo@gmail.com"
+    }
+]
+
+###
+PUT http://localhost:8080/api/v1/responsable_formations/1
+Content-Type: application/json
+
+{
+  "nom": "Jean",
+  "prenom" : "Mbaïbarem",
+  "fonction": "Conducteur de tracteur",
+  "email": "mbaïbarem@gmail.com"
+}
+
+###
+DELETE http://localhost:8080/api/v1/responsable_formations/2
