@@ -8,8 +8,8 @@ L'objectif principal de ce dépôt est de démontrer la mise en œuvre d'une arc
 
 ## 🛠 Stack Technique
 
-* **Backend :** Java 21 / Spring Boot 4.x
-* **Persistance :** Spring Data JPA / Hibernate 7
+* **Backend :** Java 21 / Spring Boot 3.x
+* **Persistance :** Spring Data JPA / Hibernate 6.x
 * **Base de données :** PostgreSQL
 * **Conteneurisation :** Docker / Docker Compose
 * **Gestionnaire de dépendances :** Maven
